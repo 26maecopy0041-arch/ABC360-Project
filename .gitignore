@@ -1,0 +1,28 @@
+# Upstream source snapshots are reference material, not part of the ABC app repo.
+/erpnext-develop/
+/erpnext-develop.zip
+/erpnext-version-15/
+/erpnext-version-15.zip
+
+# Frappe Bench runtime and generated files.
+/.sandbox/
+/bench/
+/frappe-bench/
+/sites/
+/logs/
+/env/
+/node_modules/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+.coverage
+coverage.xml
+
+# Local credentials and machine-specific configuration.
+.env
+.env.*
+!.env.example
+sites/common_site_config.json
+sites/*/site_config.json

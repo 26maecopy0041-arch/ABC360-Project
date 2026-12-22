@@ -1,0 +1,182 @@
+@font-face {
+	font-family: "ABC 360 Lato";
+	src: url("/assets/abc360/fonts/Lato-Regular.ttf") format("truetype");
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "ABC 360 Lato";
+	src: url("/assets/abc360/fonts/Lato-Bold.ttf") format("truetype");
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+}
+
+:root,
+[data-theme="light"],
+[data-theme="dark"] {
+	--abc-green: #047a0c;
+	--abc-lime: #86c504;
+	--abc-gold: #ffd98a;
+	--abc-white: #ffffff;
+	--font-stack: "ABC 360 Lato", "Lato", sans-serif;
+	--primary: var(--abc-green);
+	--primary-light: #eff8df;
+	--primary-color: var(--abc-green);
+	--brand-color: var(--abc-green);
+	--btn-primary: var(--abc-green);
+	--border-primary: var(--abc-green);
+	--bg-color: var(--abc-white);
+	--fg-color: var(--abc-white);
+	--navbar-bg: var(--abc-white);
+	--navbar-height: 76px;
+	--bg-light-gray: var(--abc-white);
+	--sidebar-select-color: #eff8df;
+	--checkbox-focus-shadow: 0 0 0 2px var(--abc-gold);
+}
+
+body {
+	font-family: var(--font-stack);
+}
+
+.navbar {
+	height: 76px;
+	background: var(--abc-white);
+	border-bottom: 3px solid var(--abc-gold);
+}
+
+.navbar .container {
+	height: 100%;
+}
+
+.navbar .navbar-home {
+	display: flex;
+	align-items: center;
+	height: 100%;
+	padding: 0;
+}
+
+.navbar .navbar-home img.app-logo {
+	display: block;
+	width: 112px;
+	height: 70px;
+	max-width: none;
+	max-height: none;
+	object-fit: cover;
+	object-position: center 45%;
+}
+
+.for-login,
+.for-forgot,
+.for-login-with-email-link,
+.for-signup,
+.for-email-login {
+	background: var(--abc-white);
+}
+
+.splash {
+	background: var(--abc-white);
+}
+
+.splash img {
+	max-width: 180px !important;
+	max-height: 180px !important;
+}
+
+a,
+.sign-up-message a {
+	color: var(--abc-green);
+}
+
+a:hover,
+.sign-up-message a:hover {
+	color: #036409;
+}
+
+.btn.btn-primary {
+	background-color: var(--abc-green);
+	border-color: var(--abc-green);
+	color: var(--abc-white);
+}
+
+.btn.btn-primary:hover,
+.btn.btn-primary:focus-visible {
+	background-color: #036409;
+	border-color: var(--abc-gold);
+	box-shadow: 0 0 0 2px var(--abc-gold);
+}
+
+.for-login .page-card,
+.for-forgot .page-card,
+.for-login-with-email-link .page-card,
+.for-signup .page-card,
+.for-email-login .page-card {
+	max-width: 460px;
+	padding: 30px 18px 38px;
+	background: var(--abc-white);
+	border: 1px solid var(--abc-lime);
+	border-top: 6px solid var(--abc-green);
+	border-bottom: 4px solid var(--abc-gold);
+	box-shadow: 0 16px 42px rgba(4, 122, 12, 0.1);
+}
+
+.for-login .page-card form,
+.for-forgot .page-card form,
+.for-login-with-email-link .page-card form,
+.for-signup .page-card form,
+.for-email-login .page-card form {
+	max-width: 360px;
+}
+
+.page-card-head {
+	padding: 18px 0 18px;
+}
+
+.page-card-head img.app-logo {
+	display: block;
+	width: min(250px, 72vw);
+	height: auto;
+	max-width: 100%;
+	max-height: none;
+	margin: 0 auto;
+	object-fit: contain;
+}
+
+.page-card-head h4 {
+	margin-top: 8px;
+	color: var(--abc-green);
+	font-family: var(--font-stack);
+	font-size: 30px;
+	font-weight: 700;
+	letter-spacing: 0.015em;
+}
+
+.page-card .form-control:focus {
+	border-color: var(--abc-green);
+	box-shadow: 0 0 0 2px var(--abc-gold);
+}
+
+.page-card .forgot-password-message a {
+	color: var(--abc-green);
+}
+
+@media (max-width: 575px) {
+	.for-login .page-card,
+	.for-forgot .page-card,
+	.for-login-with-email-link .page-card,
+	.for-signup .page-card,
+	.for-email-login .page-card {
+		max-width: calc(100vw - 32px);
+		padding: 20px 14px 28px;
+	}
+
+	.page-card-head img.app-logo {
+		width: min(215px, 66vw);
+	}
+
+	.page-card-head h4 {
+		font-size: 26px;
+	}
+}
