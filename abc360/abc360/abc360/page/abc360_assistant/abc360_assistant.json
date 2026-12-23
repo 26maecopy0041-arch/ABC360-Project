@@ -1,0 +1,9 @@
+{
+ "doctype": "Page",
+ "name": "abc360-assistant",
+ "page_name": "abc360-assistant",
+ "title": "ABC 360 Assistant",
+ "module": "ABC360",
+ "standard": "Yes",
+ "roles": []
+}

@@ -11,6 +11,7 @@ Priority is for sequencing the first usable release, not a reduction of the full
 | P3 | HR/payroll | Attendance and one approved payroll scenario | HR/account owner verifies sample calculations and role-limited payslip access |
 | P3 | Tally bridge | Idempotent integration and parallel close | Sanitized voucher sync, retry/reversal, reconciliation signed by accounts |
 | P4 | Reports/communication/offline | Dashboard, Telegram reporting, narrow offline tasks, backup/restore | Role-filtered report, duplicate-delivery handling, sync conflict and restore evidence |
+| P2 | ABC 360 assistant | Per-user API key, in-app chat, live ERP search, draft purchase and delivery documents | Each user connects their own key; tool actions use the current ERP session and leave documents in draft |
 
 ## Cross-cutting acceptance
 

@@ -25,7 +25,7 @@ The initial fit-gap will check whether ERPNext's native Lead, Opportunity, Quota
 - A local Bench is initialized under ignored `.sandbox/bench/` with pinned Frappe/ERPNext v15 source and the ABC app.
 - `abc360-dev.local` and `abc360-staging.local` are local sites with ERPNext, the ABC app, and India Compliance installed. Redis, MariaDB, and Bench processes are running for local development.
 - Local credentials are stored with owner-only permissions under ignored `.sandbox/secrets/`; Bench logs and backups remain under ignored `.sandbox/`.
-- No live business data, Tally company data, staff data, or external messages are used.
+- No live business data or staff data is loaded into the sandbox yet. When a user connects an API key and asks the assistant to search records, the prompt and selected record results are sent to OpenAI under that user's API account.
 
 ## Next implementation steps
 
@@ -35,3 +35,5 @@ The initial fit-gap will check whether ERPNext's native Lead, Opportunity, Quota
 4. Keep Bench runtime and credentials out of the repository; record ABC-owned changes in Git.
 
 See `docs/` for the working fit-gap and the decisions that remain open.
+
+The initial assistant implementation is described in [docs/assistant-mvp.md](docs/assistant-mvp.md).
